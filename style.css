@@ -1,0 +1,163 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #fff9f7;
+    font-family: Arial, sans-serif;
+    color: #604b50;
+}
+
+/* Navigation */
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 9%;
+    background-color: #fff1ef;
+}
+
+nav h2 {
+    color: #bd778b;
+    font-size: 23px;
+}
+
+.links a {
+    text-decoration: none;
+    color: #604b50;
+    margin-left: 25px;
+    font-size: 14px;
+}
+
+.links a:hover {
+    color: #d88da3;
+}
+
+/* Hero section */
+
+.hero {
+    text-align: center;
+    padding: 90px 20px;
+    background-color: #fce8e9;
+}
+
+.small {
+    color: #bd778b;
+    letter-spacing: 3px;
+    font-size: 11px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    line-height: 1.3;
+    margin: 20px 0;
+    color: #684d55;
+}
+
+.description {
+    font-size: 15px;
+    line-height: 1.8;
+    color: #806b70;
+    margin-bottom: 30px;
+}
+
+.btn {
+    background-color: #bd778b;
+    color: white;
+    text-decoration: none;
+    padding: 13px 25px;
+    border-radius: 25px;
+    font-size: 14px;
+}
+
+.btn:hover {
+    background-color: #985d70;
+}
+
+/* Moments section */
+
+.moments {
+    text-align: center;
+    padding: 65px 8%;
+}
+
+.moments h2 {
+    font-size: 27px;
+}
+
+.subtitle {
+    margin-top: 10px;
+    color: #a58d91;
+    font-size: 14px;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.card {
+    background-color: white;
+    width: 250px;
+    padding: 30px 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px #ead9dc;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+.emoji {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.card h3 {
+    margin-bottom: 12px;
+    color: #bd778b;
+}
+
+.card p {
+    font-size: 13px;
+    line-height: 1.7;
+    color: #806b70;
+}
+
+/* Quote section */
+
+.quote {
+    background-color: #fce8e9;
+    text-align: center;
+    padding: 55px 20px;
+}
+
+.quote p {
+    color: #bd778b;
+    margin-bottom: 18px;
+}
+
+.quote h2 {
+    font-size: 25px;
+    line-height: 1.6;
+    font-weight: normal;
+}
+
+/* Footer */
+
+footer {
+    text-align: center;
+    padding: 25px;
+    font-size: 13px;
+    color: #987d83;
+}
+
+footer p {
+    margin-top: 10px;
+}
